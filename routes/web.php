@@ -7,4 +7,8 @@ Route::get('/', function () {
     return redirect()->route('inventory.index');
 });
 
+Route::get('/health', function () {
+    return response()->json(['status' => 'ok'], 200);
+});
+
 Route::resource('inventory', InventoryController::class);
